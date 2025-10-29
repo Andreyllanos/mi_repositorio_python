@@ -55,6 +55,27 @@ Contiene ejercicios más dinámicos y prácticos, enfocados en estructuras de da
 - Git y GitHub
 
 ---
+## 📸 Evidencias
+
+### 🔹 Proyecto A
+**Creación y activación del entorno virtual**
+![Entorno A](img/entorno1-proyectoA.png)
+
+**Archivo `requirements.txt`**
+![Requirements A](img/requetrs-proyectoA.png)
+
+---
+
+### 🔹 Proyecto B
+**Creación y activación del entorno virtual**
+![Entorno B](img/entorno2-proyectoB.png)
+
+**Archivo `requirements.txt`**
+![Requirements B](img/requerts-proyectoB.png)
+
+---
+
+
 
 ## 💡 Autor
 **Andrey Llanos**  
